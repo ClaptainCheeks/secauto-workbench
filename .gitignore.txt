@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+
+# Environments
+.env
+.venv/
+venv/
+
+
+# VS Code
+.vscode/
+
+
+# Pytest
+.cache/
+
+
+# OS files
+.DS_Store
+Thumbs.db

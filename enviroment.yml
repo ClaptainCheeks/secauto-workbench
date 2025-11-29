@@ -1,0 +1,14 @@
+name: secauto
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - jupyterlab
+  - notebook
+  - pip
+  - pip:
+  - black
+  - flake8
+  - pre-commit
+  - pytest
+  - detect-secrets
